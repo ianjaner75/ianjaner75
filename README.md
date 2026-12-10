@@ -24,3 +24,92 @@ public class IanjanerBeltran {
     boolean disponible = true;
 
 }
+
+
+<br/>
+
+<a href="https://linkedin.com/in/ianjanerbeltran">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://ianjaner-55.lovable.app/">
+  <img src="https://img.shields.io/badge/Portafolio-00D4AA?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
+<a href="mailto:ianjaner55@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+<br clear="right"/>
+
+---
+
+## Proyectos Destacados
+
+### Proyecto Fintech — Ecosistema de Microservicios
+*Lider de desarrollo Backend* | Java 21 · Spring Boot 3 · Python · ML Engine
+
+Ecosistema de microservicios para la prediccion de Churn de tarjetas de credito, integrado con motor de Machine Learning en Python.
+
+[![Fintech](https://github-readme-stats.vercel.app/api/pin/?username=ianjaner75&repo=Proyecto-Fintech-Alura-Oracle&theme=tokyonight&hide_border=true)](https://github.com/ianjaner75/Proyecto-Fintech-Alura-Oracle)
+
+### udParents — Control Parental CICOM 2025
+*Presentado en el 15 Congreso Internacional de Computacion* | Kotlin · Firebase
+
+Aplicacion movil Android para control parental inteligente, presentada como articulo tecnico ante audiencia internacional.
+
+[![udParents](https://github-readme-stats.vercel.app/api/pin/?username=ianjaner75&repo=udParents-Control-Parental&theme=tokyonight&hide_border=true)](https://github.com/ianjaner75/udParents-Control-Parental)
+
+---
+
+## Stack Tecnologico
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+</div>
+
+---
+
+## Estadisticas
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ianjaner75&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ianjaner75&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ianjaner75&theme=tokyonight&hide_border=true"/>
+</div>
+
+---
+
+## Actividad en GitHub
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ianjaner75&theme=tokyo-night&hide_border=true&area=true"/>
+</div>
+
+---
+
+## Sobre mi
+
+- Tecnologo en Sistematizacion de Datos — U. Distrital Francisco Jose de Caldas
+- Estudiante de Ingenieria en Telematica
+- Certificado Oracle Cloud Infrastructure Foundations Associate
+- Ponente Internacional CICOM 2025
+- Disponible para nuevas oportunidades en backend
+
+---
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+</div>
