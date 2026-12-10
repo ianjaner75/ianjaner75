@@ -1,18 +1,18 @@
 <div align="center">
-  <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ianjaner%20Beltran&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Analista%20de%20Datos%20-%20Data%20Engineer%20Jr.%20-%20IA%20Aplicada&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ianjaner%20Beltran&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Analista%20de%20Datos%20-%20Data%20Engineer%20Jr.%20-%20IA%20Aplicada&descAlignY=55&descSize=16)" alt="Banner Ianjaner Beltran"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ianjaner%20Beltran&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Analista%20de%20Datos%20-%20Data%20Engineer%20Jr.%20-%20IA%20Aplicada&descAlignY=55&descSize=16" alt="Banner Ianjaner Beltran"/>
 </div>
 
 <div align="center">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=680&lines=Analista+de+Datos+%7C+Data+Engineer+Jr.;IA+Aplicada%3A+ML%2C+LLMs%2C+RAG+y+Agentes;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Oracle+Cloud;Respaldo+Backend%3A+Java+21+%2B+Spring+Boot+%2B+Docker;Abierto+a+nuevas+oportunidades](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=680&lines=Analista+de+Datos+%7C+Data+Engineer+Jr.;IA+Aplicada%3A+ML%2C+LLMs%2C+RAG+y+Agentes;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Oracle+Cloud;Respaldo+Backend%3A+Java+21+%2B+Spring+Boot+%2B+Docker;Abierto+a+nuevas+oportunidades)" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=680&lines=Analista+de+Datos+%7C+Data+Engineer+Jr.;IA+Aplicada%3A+ML%2C+LLMs%2C+RAG+y+Agentes;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Oracle+Cloud;Respaldo+Backend%3A+Java+21+%2B+Spring+Boot+%2B+Docker;Abierto+a+nuevas+oportunidades" alt="Typing SVG"/>
 </div>
 
 <br/>
 
-<img align="right" alt="coding" width="300" src="[https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif](https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif)"/>
+<img align="right" alt="coding" width="300" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
 <div align="left">
 
-```java
+~~~java
 public class IanjanerBeltran {
 
     String rol       = "Analista de Datos | Data Engineer Jr.";
@@ -25,18 +25,18 @@ public class IanjanerBeltran {
     boolean openToWork = true;
 
 }
-```
+~~~
 
 <br/>
 
-<a href="[https://www.linkedin.com/in/ianjaner-beltran](https://www.linkedin.com/in/ianjaner-beltran)">
-  <img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/ianjaner-beltran">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="[https://ianjaner75.github.io/ianjaner-55/](https://ianjaner75.github.io/ianjaner-55/)">
-  <img src="[https://img.shields.io/badge/Portafolio-00D4AA?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portafolio-00D4AA?style=for-the-badge&logo=google-chrome&logoColor=white)" alt="Portafolio"/>
+<a href="https://ianjaner75.github.io/ianjaner-55/">
+  <img src="https://img.shields.io/badge/Portafolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"/>
 </a>
 <a href="mailto:ianjaner55@gmail.com">
-  <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)" alt="Gmail"/>
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 
 </div>
@@ -83,12 +83,12 @@ Aplicación móvil Android de control parental con monitoreo y sincronización d
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -103,12 +103,12 @@ Aplicación móvil Android de control parental con monitoreo y sincronización d
 ## Estadísticas
 
 <div align="center">
-  <img height="180em" src="[https://github-stats-extended.vercel.app/api?username=ianjaner75&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true](https://github-stats-extended.vercel.app/api?username=ianjaner75&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true)" alt="Estadísticas de GitHub"/>
-  <img height="180em" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=ianjaner75&layout=compact&langs_count=7&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=ianjaner75&layout=compact&langs_count=7&theme=tokyonight&hide_border=true)" alt="Lenguajes más usados"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=ianjaner75&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estadísticas de GitHub"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ianjaner75&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Lenguajes más usados"/>
 </div>
 
 <div align="center">
-  <img src="[https://streak-stats.demolab.com/?user=ianjaner75&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=ianjaner75&theme=tokyonight&hide_border=true)" alt="Racha de GitHub"/>
+  <img src="https://streak-stats.demolab.com/?user=ianjaner75&theme=tokyonight&hide_border=true" alt="Racha de GitHub"/>
 </div>
 
 ---
@@ -116,7 +116,7 @@ Aplicación móvil Android de control parental con monitoreo y sincronización d
 ## Actividad en GitHub
 
 <div align="center">
-  <img width="100%" src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ianjaner75&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ianjaner75&theme=tokyo-night&hide_border=true&area=true)" alt="Gráfico de actividad en GitHub"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ianjaner75&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad en GitHub"/>
 </div>
 
 ---
@@ -135,5 +135,5 @@ Aplicación móvil Android de control parental con monitoreo y sincronización d
 ---
 
 <div align="center">
-  <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer)" alt="Footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer"/>
 </div>
