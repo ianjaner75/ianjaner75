@@ -1,9 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ianjaner%20Beltran&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Analista%20de%20Datos%20-%20Data%20Engineer%20Jr.%20-%20IA%20Aplicada&descAlignY=55&descSize=16" alt="Banner Ianjaner Beltran"/>
+  <img width="100%" src="banner.png" alt="Ianjaner Beltrán - Banner de Datos e Inteligencia Artificial"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=680&lines=Analista+de+Datos+%7C+Data+Engineer+Jr.;IA+Aplicada%3A+ML%2C+LLMs%2C+RAG+y+Agentes;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Oracle+Cloud;Respaldo+Backend%3A+Java+21+%2B+Spring+Boot+%2B+Docker;Abierto+a+nuevas+oportunidades" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=680&lines=Analista+de+Datos+%7C+Data+Engineer+Jr.+%F0%9F%93%8A;IA+Aplicada%3A+ML%2C+LLMs%2C+RAG+y+Agentes+%F0%9F%A4%96;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Oracle+Cloud;Respaldo+Backend%3A+Java+21+%2B+Spring+Boot+%2B+Docker;Abierto+a+nuevas+oportunidades" alt="Typing SVG"/>
 </div>
 
 <br/>
